@@ -1,0 +1,17 @@
+{
+  "name": "questao3-api",
+  "version": "1.0.0",
+  "description": "API Express containerizada",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon -L server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
